@@ -11,4 +11,15 @@ float curtosis(int arr[], int n);
 
 void imprimirArreglo(int arr[], int n);
 
+//Ejercicio 2
+const int MAX = 100;
 
+int elementoMax(int matriz[MAX][MAX], int filas, int columnas);
+
+int elementoMin(int matriz[MAX][MAX], int filas, int columnas);
+
+int calcularTraza(int matriz[MAX][MAX], int filas, int columnas);
+
+void matrizTranspuesta(int matriz[MAX][MAX], int transpuesta[MAX][MAX], int filas, int columnas);
+
+bool esSimetrica(int matriz[MAX][MAX], int filas, int columnas);

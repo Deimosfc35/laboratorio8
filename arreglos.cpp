@@ -101,5 +101,66 @@ void imprimirArreglo(int arr[], int n){
 }
 
 // ==============Ejercicio 2 ==============
+int elementoMax(int matriz[MAX][MAX], int filas, int columnas){
+    int max = matriz[0][0];
 
+    for(int i = 0; i < filas; i++){
+        for(int j = 0; j < columnas; j++){
+            if(matriz[i][j] > max) max = matriz[i][j];
+        }
+    }
+
+    return max;
+}
+
+int elementoMin(int matriz[MAX][MAX], int filas, int columnas){
+	
+    int min = matriz[0][0];
+
+    for(int i = 0; i < filas; i++){
+        for(int j = 0; j < columnas; j++){
+        	
+            if(matriz[i][j] < min) min = matriz[i][j];
+        }
+    }
+
+    return min;
+}
+
+int calcularTraza(int matriz[MAX][MAX], int filas, int columnas){
+    if(filas != columnas)
+        return -1;
+
+    int suma = 0;
+
+    for(int i = 0; i < filas; i++){
+    	
+        suma += matriz[i][i];    
+    }
+
+    return suma;
+}
+
+void matrizTranspuesta(int matriz[MAX][MAX], int transpuesta[MAX][MAX], int filas, int columnas){
+    for(int i = 0; i < filas; i++){
+        for(int j = 0; j < columnas; j++){
+        	
+            transpuesta[j][i] = matriz[i][j];
+        }
+    }
+}
+
+bool esSimetrica(int matriz[MAX][MAX], int filas, int columnas){
+    if(filas != columnas)
+        return false;
+
+    for(int i = 0; i < filas; i++){
+        for(int j = 0; j < columnas; j++){
+            if(matriz[i][j] != matriz[j][i])
+                return false;
+        }
+    }
+
+    return true;
+}
 // ==============Ejercicio 3 ==============
