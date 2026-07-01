@@ -11,7 +11,7 @@ float curtosis(int arr[], int n);
 
 void imprimirArreglo(int arr[], int n);
 
-//Ejercicio 2
+//Ejercicio 2  good
 const int MAX = 100;
 
 int elementoMax(int matriz[MAX][MAX], int filas, int columnas);
